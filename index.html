@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabFocus()">
+
+    <h1>Accessible Interactive Photo Gallery</h1>
+
+    <p>Explore the gallery using your mouse or keyboard.</p>
+
+    <div id="image" aria-live="polite">
+        Hover over an image below to display here.
+    </div>
+
+    <main class="gallery">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1015/600/400"
+             alt="Mountain landscape with a river"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1018/600/400"
+             alt="Scenic mountain valley"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1016/600/400"
+             alt="Mountain peaks in a natural landscape"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1011/600/400"
+             alt="Person in a canoe on water"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1039/600/400"
+             alt="Scenic outdoor landscape"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img class="preview"
+             src="https://picsum.photos/id/1043/600/400"
+             alt="Natural landscape"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
